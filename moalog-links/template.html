@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>모아로그 (@moalog_kr) 링크 모음</title>
+<meta name="description" content="자취·직장인 실속 살림템과 핫이슈 정리를 모아둔 모아로그 링크 모음입니다.">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="모아로그 (@moalog_kr)">
+<meta property="og:description" content="자취·직장인 실속 살림템 &amp; 핫이슈 정리">
+<meta property="og:image" content="{{AVATAR}}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="{{AVATAR}}" type="image/jpeg">
+<link rel="apple-touch-icon" href="{{AVATAR}}">
+<style>
+  :root{
+    --bg:#f4f5f7; --card:#ffffff; --ink:#14181f; --ink2:#4a5464; --muted:#8b95a5;
+    --line:#eceef2; --accent:#1f7a4d; --naver:#03c75a;
+    --shadow:0 1px 2px rgba(16,24,40,.04), 0 6px 18px -12px rgba(16,24,40,.22);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0e1116; --card:#171c24; --ink:#f2f4f7; --ink2:#c2cad6; --muted:#8b95a5;
+      --line:#232a35; --accent:#5fd39b; --naver:#04b955;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -16px rgba(0,0,0,.8); }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic",system-ui,sans-serif;
+    font-size:16px; line-height:1.5; -webkit-font-smoothing:antialiased;
+    padding:max(28px,env(safe-area-inset-top)) 16px calc(32px + env(safe-area-inset-bottom));
+  }
+  .wrap{max-width:520px; margin:0 auto}
+
+  /* 헤더 */
+  .hero{text-align:center; padding:4px 0 22px}
+  .hero .avatar{width:80px; height:80px; border-radius:50%; object-fit:cover; display:block; margin:0 auto;
+    border:3px solid var(--card); box-shadow:0 2px 10px rgba(16,24,40,.12)}
+  .hero h1{font-size:20px; letter-spacing:-.02em; margin:12px 0 2px; font-weight:800}
+  .hero .handle{font-size:12.5px; color:var(--muted); margin:0; letter-spacing:.01em}
+  .hero .tagline{font-size:13.5px; color:var(--ink2); margin:9px 0 0}
+
+  /* 공통 카드 */
+  .card{
+    display:flex; align-items:center; gap:12px; text-decoration:none; color:inherit;
+    background:var(--card); border-radius:14px; box-shadow:var(--shadow);
+    padding:11px 14px 11px 11px; margin-bottom:9px;
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .card:active{transform:scale(.988)}
+
+  /* 상단 고정 카드 */
+  .pin{padding:13px 14px; margin-bottom:24px}
+  .pin .ic{flex:0 0 auto; width:42px; height:42px; border-radius:12px; background:var(--naver);
+    color:#fff; font-weight:900; font-size:21px; display:flex; align-items:center; justify-content:center;
+    letter-spacing:-.02em}
+  .pin .info{display:flex; flex-direction:column; gap:2px; min-width:0}
+  .pin .title{font-size:14.5px; font-weight:700; letter-spacing:-.01em}
+  .pin .sub{font-size:12px; color:var(--muted)}
+  .chev{flex:0 0 auto; width:16px; height:16px; fill:none; stroke:var(--muted); stroke-width:2.2;
+    stroke-linecap:round; stroke-linejoin:round; opacity:.7}
+
+  /* 섹션 */
+  .section-head{display:flex; align-items:baseline; justify-content:space-between; margin:0 4px 10px}
+  .section-head h2{font-size:13px; font-weight:800; color:var(--ink2); margin:0; letter-spacing:-.01em}
+  .section-head .upd{font-size:11.5px; color:var(--muted)}
+
+  /* 상품 카드 */
+  .thumb{flex:0 0 auto; width:62px; height:62px; border-radius:11px; overflow:hidden; background:var(--line)}
+  .thumb img{width:100%; height:100%; object-fit:cover; display:block}
+  .card .info{display:flex; flex-direction:column; gap:5px; min-width:0; flex:1 1 auto}
+  .card .title{
+    font-size:13.8px; font-weight:600; line-height:1.35; letter-spacing:-.01em;
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .card .meta{display:flex; align-items:baseline; gap:7px}
+  .card .meta b{font-size:15px; font-weight:800; letter-spacing:-.02em; color:var(--ink)}
+  .card .src{font-size:11.5px; color:var(--muted)}
+
+  /* 하단 */
+  .foot-links{display:flex; justify-content:center; gap:14px; margin:26px 0 0}
+  .foot-links a{font-size:12.5px; color:var(--ink2); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:1px}
+  .disclosure{margin:20px 2px 0; font-size:11.3px; line-height:1.65; color:var(--muted); text-align:center}
+  .copy{margin:14px 0 0; font-size:11px; color:var(--muted); text-align:center; opacity:.8}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="hero">
+    <img class="avatar" src="{{AVATAR}}" alt="모아로그 프로필" width="80" height="80">
+    <h1>{{NAME}}</h1>
+    <p class="handle">{{HANDLE}}</p>
+    <p class="tagline">{{TAGLINE}}</p>
+  </header>
+
+  <a class="pin card" href="{{PIN_URL}}" target="_blank" rel="noopener">
+    <span class="ic" aria-hidden="true">N</span>
+    <span class="info">
+      <span class="title">{{PIN_TITLE}}</span>
+      <span class="sub">{{PIN_SUB}}</span>
+    </span>
+    <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+  </a>
+
+  <div class="section-head">
+    <h2>{{SECTION_TITLE}}</h2>
+    <span class="upd">{{UPDATED}} 업데이트</span>
+  </div>
+
+  <nav aria-label="최근 소개한 상품">
+{{CARDS}}
+  </nav>
+
+  <div class="foot-links">
+    <a href="{{BLOG}}" target="_blank" rel="noopener">블로그</a>
+    <a href="{{THREADS}}" target="_blank" rel="noopener">스레드 {{HANDLE}}</a>
+  </div>
+
+  <p class="disclosure">{{DISCLOSURE}}</p>
+  <p class="copy">© 모아로그</p>
+
+</main>
+</body>
+</html>

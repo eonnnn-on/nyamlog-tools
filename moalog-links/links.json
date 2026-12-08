@@ -1,0 +1,68 @@
+{
+  "profile": {
+    "name": "모아로그",
+    "handle": "@moalog_kr",
+    "tagline": "자취·직장인 실속 살림템 & 핫이슈 정리",
+    "avatar": "img/avatar.jpg",
+    "blog": "https://blog.naver.com/moalog_kr",
+    "threads": "https://www.threads.com/@moalog_kr"
+  },
+  "pinned": {
+    "title": "네이버 블로그 모아로그 바로가기",
+    "sub": "새로 뜬 이슈·할인 정리부터 매일 올려요",
+    "url": "https://blog.naver.com/moalog_kr"
+  },
+  "updated": "2026-12-08",
+  "sectionTitle": "최근 소개한 살림템",
+  "items": [
+    {
+      "title": "남성 기모 코듀로이 투웨이 와이드 핀턱 팬츠",
+      "price": "9,990원",
+      "source": "토스쇼핑",
+      "url": "https://toss.shopping/_m/X0rfTOyf",
+      "image": "img/pants.jpg",
+      "added": "2026-12-08"
+    },
+    {
+      "title": "닥터방기원 맥주효모 샴푸 1L 2개 + 증정 3매",
+      "price": "15,420원",
+      "source": "토스쇼핑",
+      "url": "https://toss.shopping/_m/fZREtSr",
+      "image": "img/shampoo.jpg",
+      "added": "2026-12-08"
+    },
+    {
+      "title": "이지앤프리 에어클립 프레시 밀폐용기 5종 7P",
+      "price": "8,990원",
+      "source": "토스쇼핑",
+      "url": "https://toss.shopping/_m/tgVmvOOA",
+      "image": "img/container.jpg",
+      "added": "2026-12-08"
+    },
+    {
+      "title": "폰타나 파르마 콰트로치즈 크림 430g 3개",
+      "price": "11,080원",
+      "source": "토스쇼핑",
+      "url": "https://toss.shopping/_m/XMsW3bLA",
+      "image": "img/cheese.jpg",
+      "added": "2026-12-08"
+    },
+    {
+      "title": "파파네정육점 통삼겹살 수육용 1kg 2개",
+      "price": "14,900원",
+      "source": "토스쇼핑",
+      "url": "https://toss.shopping/_m/1KPQgMJr",
+      "image": "img/pork.jpg",
+      "added": "2026-12-07"
+    },
+    {
+      "title": "테팔 셰프드 프랑스 궁중팬 28cm",
+      "price": "19,990원",
+      "source": "토스쇼핑",
+      "url": "https://toss.shopping/_m/Ny6NYZVC",
+      "image": "img/pan.jpg",
+      "added": "2026-12-07"
+    }
+  ],
+  "disclosure": "이 페이지의 일부 링크는 토스쇼핑 쉐어링크·쿠팡 파트너스·네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+}
