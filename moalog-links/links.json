@@ -12,9 +12,25 @@
     "sub": "새로 뜬 이슈·할인 정리부터 매일 올려요",
     "url": "https://blog.naver.com/moalog_kr"
   },
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sectionTitle": "최근 소개한 살림템",
   "items": [
+    {
+      "title": "농협안심 탄탄대로쌀 햅쌀 10kg",
+      "price": "앱에서 확인",
+      "source": "토스쇼핑",
+      "url": "https://toss.shopping/_m/lclWleQw",
+      "image": "img/rice.jpg",
+      "added": "2026-12-10"
+    },
+    {
+      "title": "센텔리안24 마데카 크림 타이트 리프팅 50ml 7p+15ml 3p",
+      "price": "앱에서 확인",
+      "source": "토스쇼핑",
+      "url": "https://toss.shopping/_m/TpBEAntl",
+      "image": "img/cream.jpg",
+      "added": "2026-12-10"
+    },
     {
       "title": "숨 데일리 화장지 3겹 30롤 2팩",
       "price": "앱에서 확인",
