@@ -16,18 +16,20 @@
   "sectionTitle": "최근 소개한 살림템",
   "items": [
     {
-      "title": "법성포 영광굴비 20마리",
-      "sub": "리뷰 5,742 · 평점 4.3 · 무료배송",
+      "title": "법성포 영광굴비 20마리(20cm 내외)",
+      "price": "앱에서 확인",
+      "source": "토스쇼핑",
       "url": "https://toss.shopping/_m/TdsOEkBc",
-      "img": "img/corvina.jpg",
-      "tag": "토스쇼핑"
+      "image": "img/corvina.jpg",
+      "added": "2026-12-13"
     },
     {
       "title": "슬립앤슬립 깊은잠 베개 S+커버",
-      "sub": "186,000 → 95,000원(48%) · 리뷰 24,397",
+      "price": "95,000원(48%)",
+      "source": "네이버",
       "url": "https://naver.me/GJZfsnpV",
-      "img": "img/pillow.jpg",
-      "tag": "네이버"
+      "image": "img/pillow.jpg",
+      "added": "2026-12-13"
     },
     {
       "title": "교동 사골곰탕 500g 18개",
