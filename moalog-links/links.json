@@ -12,9 +12,25 @@
     "sub": "새로 뜬 이슈·할인 정리부터 매일 올려요",
     "url": "https://blog.naver.com/moalog_kr"
   },
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sectionTitle": "최근 소개한 살림템",
   "items": [
+    {
+      "title": "AC+ 트러블 패치, 56매, 4개",
+      "price": "4,900원 (50%)",
+      "source": "토스쇼핑",
+      "url": "https://toss.shopping/_m/zqfi6pwl",
+      "image": "img/patch_1225.jpg",
+      "added": "2026-12-25"
+    },
+    {
+      "title": "셰프초이스 한입 너비아니, 750g",
+      "price": "7,900원 (46%)",
+      "source": "토스쇼핑",
+      "url": "https://toss.shopping/_m/NrM7bHj5",
+      "image": "img/neobiani_1225.jpg",
+      "added": "2026-12-25"
+    },
     {
       "title": "란센 초음파 렌즈세척기 BPL-04 화이트",
       "price": "9,900원 (83%)",
